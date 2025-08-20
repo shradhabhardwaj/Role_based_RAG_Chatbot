@@ -1,0 +1,71 @@
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+**/venv/
+**/env/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Secrets
+.env
+*.env
+
+# IDE/Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project-specific
+resources/vectorstore/
+*.lock
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+secret.py
+
+# Virtual environments
+**/venv
+**/env/
+**/.venv/
+**/ENV/
+.venv
+venv
+venv/
+.idea/ 
+*.lock
+resources/vectorstore
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Secrets
+.env
+*.env
+
+# IDE/Editor
+.vscode/
+.idea/
+**/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.dbds-rpc-01/env/ 
+ds-rpc-01/env/
